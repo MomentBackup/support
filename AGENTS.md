@@ -12,14 +12,17 @@ read the same text. Edit `AGENTS.md`, and keep `CLAUDE.md` as the link, never a 
 Michael's standing decisions. The full text is in the desktop repo's `AGENTS.md`
 (`~/Development/MomentBackup/AGENTS.md`).
 
-- **No test or proof machinery (2026-11-16).** Do not add a test file, case, fixture, CI job,
-  workflow, gate, proof document, receipt, or screenshot, and do not ask Michael for one. A
-  quick check of your own change that leaves nothing behind is allowed: a throwaway script or a
-  local dev server outside the repo, deleted after. It is required before a change to payments,
-  license keys, signatures, or restores goes live, plus one check that changes nothing after the
-  deploy. Report it as one line in the desktop `PROGRESS.md`. Full rule: desktop `AGENTS.md`.
-- **Tests, CI, release automation, packaging, and code signing are paused (2026-10-01).**
-  GitHub Actions is disabled. Do not add or enable a workflow until Michael decides a new plan.
+- **Tests and CI: useful, fast, cheap (2026-11-16).** Tests, CI jobs, proof documents, and
+  screenshots are allowed when they earn their place. A test fails when the code breaks in a way
+  a user would notice, runs fast, and runs locally or on the homelab first. A CI job runs only
+  where it needs GitHub, with a timeout, cancelled when a newer push replaces it, and artifacts
+  kept 3 days or less; nothing paid runs on every push, and turning Actions on here is Michael's
+  call. Run your own change before it ships; for payments, license keys, signatures, or restores
+  that is required, plus one check after the deploy that changes nothing. Full rule: desktop
+  `AGENTS.md`.
+- **Release automation, packaging, and code signing are paused (2026-10-01).**
+  GitHub Actions is disabled. Tests may come back under the rule above; release automation,
+  packaging, and signing wait until Michael decides a new plan.
 - **One banned word.** Never write "h‑o‑u‑s‑e‑h‑o‑l‑d" in pages, templates, docs, commit messages, or
   mockups. Say **your computers**, **this hub**, or **the owner**, and do not swap in a synonym
   (2026-08-09).
