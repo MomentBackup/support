@@ -12,9 +12,12 @@ read the same text. Edit `AGENTS.md`, and keep `CLAUDE.md` as the link, never a 
 Michael's standing decisions. The full text is in the desktop repo's `AGENTS.md`
 (`~/Development/MomentBackup/AGENTS.md`).
 
-- **No new tests or proofs.** Do not propose, request, plan, write, generate, record, or
-  automate a test, proof, gate, receipt, screenshot, workflow, or CI job. If work seems to need
-  one, stop: do not make one, and do not ask Michael for one.
+- **No test or proof machinery (2026-11-16).** Do not add a test file, case, fixture, CI job,
+  workflow, gate, proof document, receipt, or screenshot, and do not ask Michael for one. A
+  quick check of your own change that leaves nothing behind is allowed: a throwaway script or a
+  local dev server outside the repo, deleted after. It is required before a change to payments,
+  license keys, signatures, or restores goes live, plus one check that changes nothing after the
+  deploy. Report it as one line in the desktop `PROGRESS.md`. Full rule: desktop `AGENTS.md`.
 - **Tests, CI, release automation, packaging, and code signing are paused (2026-10-01).**
   GitHub Actions is disabled. Do not add or enable a workflow until Michael decides a new plan.
 - **One banned word.** Never write "h‑o‑u‑s‑e‑h‑o‑l‑d" in pages, templates, docs, commit messages, or
