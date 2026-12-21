@@ -20,9 +20,10 @@ Michael's standing decisions. The full text is in the desktop repo's `AGENTS.md`
   call. Run your own change before it ships; for payments, license keys, signatures, or restores
   that is required, plus one check after the deploy that changes nothing. Full rule: desktop
   `AGENTS.md`.
-- **Release automation, packaging, and code signing are paused (2026-10-01).**
-  GitHub Actions is disabled. Tests may come back under the rule above; release automation,
-  packaging, and signing wait until Michael decides a new plan.
+- **Release workflow (updated 2026-11-11, 2026-12-20).**
+  GitHub Actions is disabled in this repository. Desktop releases (2.0, 3.0) run from
+  `MomentBackup/MomentBackup`'s manual Release workflow when Michael gives the go-ahead.
+  Hub image publication remains paused.
 - **One banned word.** Never write "h‑o‑u‑s‑e‑h‑o‑l‑d" in pages, templates, docs, commit messages, or
   mockups. Say **your computers**, **this hub**, or **the owner**, and do not swap in a synonym
   (2026-08-09).
