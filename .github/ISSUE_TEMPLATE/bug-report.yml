@@ -30,7 +30,7 @@ body:
     attributes:
       label: MomentBackup version
       description: Find this in Settings.
-      placeholder: e.g. 1.0.15
+      placeholder: e.g. 3.0.3
     validations:
       required: true
 
