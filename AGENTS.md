@@ -31,8 +31,10 @@ Michael's standing decisions. The full text is in the desktop repo's `AGENTS.md`
   structure tells, internal words, essays, or visual slop. The full list is "AI slop ban" in
   the desktop `AGENTS.md`.
 - Secrets never appear in the repo, chat, commits, logs, or CLI arguments.
-- Record finished work in the desktop repo: a dated `PROGRESS.md` entry and a reconciled
-  `TODO.md`.
+- Notes live in the desktop repo. `TODO.md` holds open jobs only: delete a line when its job is
+  done. A deploy, a release or a check by hand gets one short file in `log/`, naming the deployment
+  and its rollback target. Everything else goes in the commit message. `PROGRESS.md` is history: do
+  not add to it.
 
 ## Support rules
 
