@@ -4,8 +4,8 @@ The public support home for MomentBackup on GitHub: `README.md`, `SECURITY.md`, 
 templates in `.github/`, and Discussions. Part of the MomentBackup org;
 `MomentBackup/MomentBackup` is the desktop repo.
 
-`AGENTS.md` is the only instructions file. `CLAUDE.md` is a symlink to it, so Codex and Claude
-read the same text. Edit `AGENTS.md`, and keep `CLAUDE.md` as the link, never a copy.
+`AGENTS.md` is the only instructions file; Claude Code and Gemini both read it. Do not add a
+`CLAUDE.md`: Claude Code would then skip the `AGENTS.md` files.
 
 ## MomentBackup-wide rules
 
@@ -23,7 +23,7 @@ Michael's standing decisions. The full text is in the desktop repo's `AGENTS.md`
 - **Release workflow (updated 2026-11-11, 2026-12-20).**
   GitHub Actions is disabled in this repository. Desktop releases (2.0, 3.0) run from
   `MomentBackup/MomentBackup`'s manual Release workflow when Michael gives the go-ahead.
-  Hub image publication remains paused.
+  The Hub image is published by hand from the hub repo (`hub-image.yml`, Michael, 2026-12-22).
 - **One banned word.** Never write "h‑o‑u‑s‑e‑h‑o‑l‑d" in pages, templates, docs, commit messages, or
   mockups. Say **your computers**, **this hub**, or **the owner**, and do not swap in a synonym
   (2026-08-09).
