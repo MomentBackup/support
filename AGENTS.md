@@ -4,7 +4,7 @@ The public support home for MomentBackup on GitHub: `README.md`, `SECURITY.md`, 
 templates in `.github/`, and Discussions. Part of the MomentBackup org;
 `MomentBackup/MomentBackup` is the desktop repo.
 
-`AGENTS.md` is the only instructions file; Claude Code and Gemini both read it. Do not add a
+`AGENTS.md` is the only instructions file; Claude Code, Gemini and Codex all read it. Do not add a
 `CLAUDE.md`: Claude Code would then skip the `AGENTS.md` files.
 
 ## MomentBackup-wide rules
